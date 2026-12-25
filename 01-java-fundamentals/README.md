@@ -7,7 +7,7 @@ A structured collection of Java programming exercises demonstrating core languag
 | Area | Concepts |
 |---|---|
 | Data Types | Primitive types, reference types, type conversion, type promotion, overflow |
-| Operators | Arithmetic, relational, logical, bitwise operators |
+| Operators | Arithmetic, unary, relational, logical, assignment, bitwise, shift, ternary operators, precedence, associativity, and expressions |
 | Control Flow | Conditional statements, switch expressions, loops |
 | Methods | Method declarations, parameters, return types, overloading |
 | Strings | String immutability, StringBuilder, string manipulation |
@@ -35,6 +35,16 @@ A structured collection of Java programming exercises demonstrating core languag
 | String Immutability | String Pool and immutable objects | [View](./data-types/Problem12StringImmutability.java) |
 | Wrapper Classes | Autoboxing, unboxing, and null handling | [View](./data-types/Problem13WrapperClasses.java) |
 | Default vs Local Variables | Default initialization and definite assignment | [View](./data-types/Problem14DefaultVsLocalVariables.java) |
+| Arithmetic Operators | Arithmetic operations, integer division, remainder | [View](./operators/Problem01ArithmeticOperators.java) |
+| Negative Arithmetic | Negative division and remainder | [View](./operators/Problem02NegativeArithmetic.java) |
+| Unary Operators | Prefix, postfix, increment, decrement | [View](./operators/Problem03UnaryOperators.java) |
+| Relational Operators | Comparison and equality | [View](./operators/Problem04RelationalOperators.java) |
+| Logical Operators | Boolean logic and short-circuit evaluation | [View](./operators/Problem05LogicalOperators.java) |
+| Assignment Operators | Compound assignment and implicit casting | [View](./operators/Problem06AssignmentOperators.java) |
+| Bitwise Operators | AND, OR, XOR, complement | [View](./operators/Problem07BitwiseOperators.java) |
+| Shift Operators | Left, signed right, unsigned right shift | [View](./operators/Problem08ShiftOperators.java) |
+| Ternary Operator | Conditional and nested expressions | [View](./operators/Problem09TernaryOperator.java) |
+| Expressions Challenge | Precedence, associativity, evaluation, combined expressions | [View](./operators/Problem10ExpressionsChallenge.java) |
 ## Engineering Practices
 
 - Meaningful naming conventions
