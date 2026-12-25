@@ -1,5 +1,5 @@
 
-package com.oop.staticVsInstance;
+package staticVsInstance;
 
 public class Student {
 

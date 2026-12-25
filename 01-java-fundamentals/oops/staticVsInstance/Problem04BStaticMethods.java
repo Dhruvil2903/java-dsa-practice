@@ -1,4 +1,4 @@
-package com.oop.staticVsInstance;
+package staticVsInstance;
 
 public class Problem04BStaticMethods {
     public static void main(String[] args) {

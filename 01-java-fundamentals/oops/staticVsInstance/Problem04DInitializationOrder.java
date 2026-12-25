@@ -1,4 +1,4 @@
-package com.oop.staticVsInstance;
+package staticVsInstance;
 
 public class Problem04DInitializationOrder {
     public static void main(String[] args) {
