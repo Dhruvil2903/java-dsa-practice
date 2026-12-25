@@ -95,6 +95,37 @@ A structured collection of Java programming exercises demonstrating core languag
 | String Palindrome | String reversal and content comparison | [View](./strings/Problem09StringPalindrome.java) |
 | Strings Challenge | Character counting, vowel/consonant analysis, splitting and reversal | [View](./strings/Problem10StringsChallenge.java) |
 
+
+## 6. Object-Oriented Programming (OOP)
+
+| Problem | Concepts Demonstrated | Solution |
+|---|---|---|
+| Problem 01 – Classes and Objects | Classes, objects, fields and methods | [View Code](./oops/classesAndObjects/Problem01ClassesAndObjects.java) |
+| Problem 01B – Object References | Reference variables and shared object references | [View Code](./oops/classesAndObjects/Problem01BObjectReferences.java) |
+| Problem 01C – Reference Reassignment | Object creation and reference reassignment | [View Code](./oops/classesAndObjects/Problem01CReferenceReassignment.java) |
+| Problem 02 – Constructors | No-argument and parameterized constructors | [View Code](./oops/constructors/Problem02Constructors.java) |
+| Problem 03 – this Keyword | Instance variable access and constructor chaining | [View Code](./oops/thisKeyword/Problem03ThisKeyword.java) |
+| Problem 04 – Static vs Instance | Static and instance variables | [View Code](./oops/staticVsInstance/Problem04StaticVsInstance.java) |
+| Problem 04B – Static Methods | Static methods and instance members | [View Code](./oops/staticVsInstance/Problem04BStaticMethods.java) |
+| Problem 04C – Static Initialization Block | Static initialization | [View Code](./oops/staticVsInstance/Problem04CStaticBlock.java) |
+| Problem 04D – Initialization Order | Static blocks, instance blocks and constructors | [View Code](./oops/staticVsInstance/Problem04DInitializationOrder.java) |
+| Problem 04E – Static vs Instance Counter | Shared and individual counters | [View Code](./oops/staticVsInstance/Problem04EStaticVsInstanceCounter.java) |
+
+### Running OOP Exercises
+
+When downloading this repository as a ZIP file, don't just read the solutions. Try running each exercise independently.
+
+- Open the project in your Java IDE.
+- Locate the required Problem class.
+- Run each exercise using its main() method.
+- Use shared classes such as Student.java wherever required.
+- When experimenting with multiple examples in one file, comment out unrelated code and run one example at a time.
+- Predict the output before running the program.
+- Modify values and experiment to understand the behaviour.
+
+The objective is to understand the implementation independently rather than simply copying and executing code.
+
+
 ## Engineering Practices
 
 - Meaningful naming conventions
@@ -102,6 +133,8 @@ A structured collection of Java programming exercises demonstrating core languag
 - Appropriate data type selection
 - Edge-case handling
 - Time and space complexity analysis where applicable
+
+
 
 ## Environment
 
