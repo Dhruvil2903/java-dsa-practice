@@ -17,7 +17,7 @@ A structured collection of Java programming exercises demonstrating core languag
 | Generics | Generic classes, methods, bounded types |
 | Functional Programming | Lambda expressions, functional interfaces, Streams API |
 
-## Selected Implementations
+## DataTypes
 
 | Problem | Concepts Demonstrated | Solution |
 |---|---|---|
@@ -35,6 +35,10 @@ A structured collection of Java programming exercises demonstrating core languag
 | String Immutability | String Pool and immutable objects | [View](./data-types/Problem12StringImmutability.java) |
 | Wrapper Classes | Autoboxing, unboxing, and null handling | [View](./data-types/Problem13WrapperClasses.java) |
 | Default vs Local Variables | Default initialization and definite assignment | [View](./data-types/Problem14DefaultVsLocalVariables.java) |
+
+## Operators and Expressions
+| Problem | Concepts Demonstrated | Solution |
+|---|---|---|
 | Arithmetic Operators | Arithmetic operations, integer division, remainder | [View](./operators/Problem01ArithmeticOperators.java) |
 | Negative Arithmetic | Negative division and remainder | [View](./operators/Problem02NegativeArithmetic.java) |
 | Unary Operators | Prefix, postfix, increment, decrement | [View](./operators/Problem03UnaryOperators.java) |
@@ -45,6 +49,22 @@ A structured collection of Java programming exercises demonstrating core languag
 | Shift Operators | Left, signed right, unsigned right shift | [View](./operators/Problem08ShiftOperators.java) |
 | Ternary Operator | Conditional and nested expressions | [View](./operators/Problem09TernaryOperator.java) |
 | Expressions Challenge | Precedence, associativity, evaluation, combined expressions | [View](./operators/Problem10ExpressionsChallenge.java) |
+
+## Control Flow
+
+| Problem | Concepts Demonstrated | Solution |
+|---|---|---|
+| Number Classification | if-else, positive, negative, zero, even and odd | [View](./conditions/Problem01NumberClassification.java) |
+| Largest of Three | Nested if-else and relational comparisons | [View](./conditions/Problem02LargestOfThree.java) |
+| Grade Calculator | else-if ladder and input validation | [View](./conditions/Problem03GradeCalculator.java) |
+| Switch Calculator | Traditional switch, case, break, default | [View](./conditions/Problem04SwitchCalculator.java) |
+| Modern Switch | Switch expressions and arrow labels | [View](./conditions/Problem05ModernSwitch.java) |
+| Multiplication Table | for loop and iteration | [View](./conditions/Problem06MultiplicationTable.java) |
+| Number Analysis | while loop, digit extraction, digit counting, digit sum | [View](./conditions/Problem07NumberAnalysis.java) |
+| Input Validation | do-while loop and validation conditions | [View](./conditions/Problem08InputValidation.java) |
+| Loop Control | break and continue statements | [View](./conditions/Problem09LoopControl.java) |
+| Control Flow Challenge | Combined conditions, loops, break and continue | [View](./conditions/Problem10ControlFlowChallenge.java) |
+
 ## Engineering Practices
 
 - Meaningful naming conventions
