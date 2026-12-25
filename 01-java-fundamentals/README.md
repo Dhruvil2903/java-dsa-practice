@@ -80,6 +80,21 @@ A structured collection of Java programming exercises demonstrating core languag
 | Array Parameters | Passing arrays to methods and finding maximum | [View](./methods/Problem09ArrayParameter.java) |
 | Methods Challenge | Combining methods, arrays, calculations and conditions | [View](./methods/Problem10MethodsChallenge.java) |
 
+## Strings
+
+| Problem | Concepts Demonstrated | Solution |
+|---|---|---|
+| String Basics | String declaration, concatenation, length and character access | [View](./strings/Problem01StringBasics.java) |
+| String Immutability | String immutability and concatenation | [View](./strings/Problem02StringImmutability.java) |
+| String Comparison | String Pool, reference comparison and content comparison | [View](./strings/Problem03StringComparison.java) |
+| String Methods | trim, uppercase, lowercase, contains, startsWith and endsWith | [View](./strings/Problem04StringMethods.java) |
+| Substring | substring extraction and String indexing | [View](./strings/Problem05Substring.java) |
+| String Searching | indexOf, lastIndexOf and contains | [View](./strings/Problem06StringSearching.java) |
+| String Replacement | replace, split and array iteration | [View](./strings/Problem07StringReplacement.java) |
+| StringBuilder | Mutable strings, append, insert, replace, delete and reverse | [View](./strings/Problem08StringBuilder.java) |
+| String Palindrome | String reversal and content comparison | [View](./strings/Problem09StringPalindrome.java) |
+| Strings Challenge | Character counting, vowel/consonant analysis, splitting and reversal | [View](./strings/Problem10StringsChallenge.java) |
+
 ## Engineering Practices
 
 - Meaningful naming conventions

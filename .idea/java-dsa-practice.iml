@@ -7,6 +7,7 @@
       <sourceFolder url="file://$MODULE_DIR$/01-java-fundamentals/data-types" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/01-java-fundamentals/methods" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/01-java-fundamentals/operators" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/01-java-fundamentals/strings" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
