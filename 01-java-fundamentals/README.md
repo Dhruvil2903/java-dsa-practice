@@ -100,11 +100,11 @@ A structured collection of Java programming exercises demonstrating core languag
 
 | Problem | Concepts Demonstrated | Solution |
 |---|---|---|
-| Problem 01 – Classes and Objects | Classes, objects, fields and methods | [View Code](./oops/classesAndObjects/Problem01ClassesAndObjects.java) |
-| Problem 01B – Object References | Reference variables and shared object references | [View Code](./oops/classesAndObjects/Problem01BObjectReferences.java) |
-| Problem 01C – Reference Reassignment | Object creation and reference reassignment | [View Code](./oops/classesAndObjects/Problem01CReferenceReassignment.java) |
-| Problem 02 – Constructors | No-argument and parameterized constructors | [View Code](./oops/constructors/Problem02Constructors.java) |
-| Problem 03 – this Keyword | Instance variable access and constructor chaining | [View Code](./oops/thisKeyword/Problem03ThisKeyword.java) |
+| Problem 01 – Classes and Objects | Classes, objects, fields and methods | [View Code](./oops/Problem01ClassesAndObjects.java) |
+| Problem 01B – Object References | Reference variables and shared object references | [View Code](./oops/Problem01BObjectReferences.java) |
+| Problem 01C – Reference Reassignment | Object creation and reference reassignment | [View Code](./oops/Problem01CReferenceReassignment.java) |
+| Problem 02 – Constructors | No-argument and parameterized constructors | [View Code](./oops/Problem02Constructors.java) |
+| Problem 03 – this Keyword | Instance variable access and constructor chaining | [View Code](./oops/Problem03ThisKeyword.java) |
 | Problem 04 – Static vs Instance | Static and instance variables | [View Code](./oops/staticVsInstance/Problem04StaticVsInstance.java) |
 | Problem 04B – Static Methods | Static methods and instance members | [View Code](./oops/staticVsInstance/Problem04BStaticMethods.java) |
 | Problem 04C – Static Initialization Block | Static initialization | [View Code](./oops/staticVsInstance/Problem04CStaticBlock.java) |
