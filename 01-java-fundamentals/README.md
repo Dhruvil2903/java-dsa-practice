@@ -65,6 +65,21 @@ A structured collection of Java programming exercises demonstrating core languag
 | Loop Control | break and continue statements | [View](./conditions/Problem09LoopControl.java) |
 | Control Flow Challenge | Combined conditions, loops, break and continue | [View](./conditions/Problem10ControlFlowChallenge.java) |
 
+## Methods
+
+| Problem | Concepts Demonstrated | Solution |
+|---|---|---|
+| Method Basics | Method declaration, invocation, static methods | [View](./methods/Problem01MethodBasics.java) |
+| Method Parameters | Parameters and arguments | [View](./methods/Problem02MethodParameters.java) |
+| Return Values | Return types and method results | [View](./methods/Problem03ReturnValues.java) |
+| Method Overloading | Compile-time polymorphism and method signatures | [View](./methods/Problem04MethodOverloading.java) |
+| Pass-by-Value | Primitive argument passing and local variables | [View](./methods/Problem05PassByValue.java) |
+| Method Decomposition | Breaking tasks into reusable methods | [View](./methods/Problem06MethodDecomposition.java) |
+| Varargs | Variable-length arguments | [View](./methods/Problem07Varargs.java) |
+| Recursion | Base cases, recursive calls and call stack | [View](./methods/Problem08Recursion.java) |
+| Array Parameters | Passing arrays to methods and finding maximum | [View](./methods/Problem09ArrayParameter.java) |
+| Methods Challenge | Combining methods, arrays, calculations and conditions | [View](./methods/Problem10MethodsChallenge.java) |
+
 ## Engineering Practices
 
 - Meaningful naming conventions
